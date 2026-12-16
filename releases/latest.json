@@ -5,8 +5,8 @@
   "mandatory": false,
   "downloadUrl": "https://github.com/wensheng-ai/mowan-agent-releases/releases/download/v2.3.6/Mowan-Agent-Setup-2.3.6.exe",
   "backupDownloadUrl": "https://ukapi.cc/downloads/Mowan-Agent-Setup-2.3.6.exe",
-  "sha256": "557b8e25caa7a1554bb1947425e37a61cf4457e2b6aa772bdae5e0c1820daa8f",
-  "fileSize": 290414224,
+  "sha256": "36b0bd6cf1c5a7be6e03f0f642fcba7a35f59bd4bb685b87d1b0bc8430e3eb0a",
+  "fileSize": 294966360,
   "changelog": [
     "🛠️ 修复更新下载失败：主地址不可用时自动切换备用镜像",
     "🌐 更新清单主下载地址改为 GitHub Release"
