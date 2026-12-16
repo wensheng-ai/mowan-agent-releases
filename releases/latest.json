@@ -1,14 +1,14 @@
 {
-  "version": "2.3.5",
+  "version": "2.3.6",
   "releaseDate": "2026-12-16",
   "minSupportedVersion": "1.0.0",
   "mandatory": false,
-  "downloadUrl": "https://ukapi.cc/downloads/Mowan-Agent-Setup-2.3.5.exe",
-  "backupDownloadUrl": "https://github.com/wensheng-ai/mowan-agent-releases/releases/download/v2.3.5/Mowan-Agent-Setup-2.3.5.exe",
+  "downloadUrl": "https://github.com/wensheng-ai/mowan-agent-releases/releases/download/v2.3.6/Mowan-Agent-Setup-2.3.6.exe",
+  "backupDownloadUrl": "https://ukapi.cc/downloads/Mowan-Agent-Setup-2.3.6.exe",
   "sha256": "557b8e25caa7a1554bb1947425e37a61cf4457e2b6aa772bdae5e0c1820daa8f",
   "fileSize": 290414224,
   "changelog": [
-    "✨ 新增提供商的模型默认支持图片",
-    "🛠️ 技能目录可按来源筛选并支持额外内置技能根"
+    "🛠️ 修复更新下载失败：主地址不可用时自动切换备用镜像",
+    "🌐 更新清单主下载地址改为 GitHub Release"
   ]
 }
